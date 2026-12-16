@@ -1,8 +1,8 @@
 {
- "version": "0.9.0",
- "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.9.0/game-0.9.0.zip",
- "checksum": "65896d964972e5da095098c11dc5a86fa57b10f89785c776a603dc0a901df472",
+ "version": "0.10.0",
+ "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.10.0/game-0.10.0.zip",
+ "checksum": "bda89f627c548a4a0f3d39f55412fb8ca0215c121e0ef3b24de452fba783f2f8",
  "native": 10,
  "apk": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.8.1/kino-ne-dlya-mamy-0.8.1.apk",
- "notes": "Музика й звуки, меню з паузою, витрати, рекорди, SMS від мами. Старт наодинці та дорожчі кімнати"
+ "notes": "Сотні нових реплік без повторів, діалоги на двох, відвертіші натяки в описах фільмів, кімнат і реквізиту"
 }
