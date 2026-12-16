@@ -1,8 +1,8 @@
 {
- "version": "0.10.1",
- "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.10.1/game-0.10.1.zip",
- "checksum": "45713a8e736776c245dfb72eff1d220ca9561b9e8f895ab9b8e5d27573ed84ef",
+ "version": "0.11.0",
+ "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.11.0/game-0.11.0.zip",
+ "checksum": "146220d9a31c9bd9b9180192ae097eb071c139b64dffa6c6e3820661019ef19a",
  "native": 10,
  "apk": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.8.1/kino-ne-dlya-mamy-0.8.1.apk",
- "notes": "Ширма на зйомці, вихід зірки, сердечка й жести акторів"
+ "notes": "Нові статури акторів, 11 вправ у спортзалі та розминка в коридорах"
 }
