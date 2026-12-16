@@ -1,0 +1,8 @@
+{
+ "version": "0.8.1",
+ "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.8.1/game-0.8.1.zip",
+ "checksum": "38a9249b58a2fb99d55c1995e177de85cf36a81bbbef67761177434011488e95",
+ "native": 10,
+ "apk": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.8.1/kino-ne-dlya-mamy-0.8.1.apk",
+ "notes": "Кнопка оновлення та ще 670 реплік для акторів"
+}
