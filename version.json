@@ -1,8 +1,8 @@
 {
- "version": "0.12.0",
- "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.12.0/game-0.12.0.zip",
- "checksum": "3effcc46b91423386f4451d29daadad7ca9d7cc82e85688737a5d26d47b2455a",
- "native": 10,
- "apk": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.8.1/kino-ne-dlya-mamy-0.8.1.apk",
- "notes": "Зручніша зйомка: ідеї сцен з картинками, накази режисера, підказка, коли продавати"
+ "version": "0.12.1",
+ "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.12.1/game-0.12.1.zip",
+ "checksum": "ea38d2eefdf45f448832466601c7b271818082b4d34f5c3da7f745f639ac9084",
+ "native": 12,
+ "apk": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.12.1/kino-ne-dlya-mamy-0.12.1.apk",
+ "notes": "Гра на весь екран планшета, поворот і більший текст"
 }
