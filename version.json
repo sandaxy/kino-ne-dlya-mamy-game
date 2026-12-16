@@ -1,8 +1,8 @@
 {
- "version": "0.12.1",
- "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.12.1/game-0.12.1.zip",
- "checksum": "ea38d2eefdf45f448832466601c7b271818082b4d34f5c3da7f745f639ac9084",
+ "version": "0.13.0",
+ "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.13.0/game-0.13.0.zip",
+ "checksum": "6fa9231025e3c17813b8b34f57e824b3491dd9ef92141ab1b33e0af20fe054b7",
  "native": 12,
  "apk": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.12.1/kino-ne-dlya-mamy-0.12.1.apk",
- "notes": "Гра на весь екран планшета, поворот і більший текст"
+ "notes": "54 нові портрети з ролями, одяг і зачіски під них"
 }
