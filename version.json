@@ -1,8 +1,8 @@
 {
- "version": "0.15.3",
- "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.15.3/game-0.15.3.zip",
- "checksum": "80e35398cef16ea3b4708daced384a9d65c605b422b7f65ab6829e836e88561a",
+ "version": "0.15.4",
+ "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.15.4/game-0.15.4.zip",
+ "checksum": "249f57bc0428f57f5e32f054c12e5dfb03ff75ea24d7f0728a730d04cfb48de9",
  "native": 12,
  "apk": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.12.1/kino-ne-dlya-mamy-0.12.1.apk",
- "notes": "На планшеті студія завжди в ширину: 6 кімнат у ряд, 3 поверхи. Гра швидше помічає оновлення"
+ "notes": "У меню з'явилося поле для промокодів"
 }
