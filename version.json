@@ -1,8 +1,8 @@
 {
- "version": "0.15.0",
- "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.15.0/game-0.15.0.zip",
- "checksum": "97ef8e34731373448859bf345df8ae975345c1936bd9dc6da584eefd61582692",
+ "version": "0.15.1",
+ "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.15.1/game-0.15.1.zip",
+ "checksum": "6f21885a12160360408c1cd85913d346709834d1dd3e4655bb2dc2f04c43f3ed",
  "native": 12,
  "apk": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.12.1/kino-ne-dlya-mamy-0.12.1.apk",
- "notes": "П'ять рівнів кімнат, зйомка в шести звичайних кімнатах, шість змінних декорацій, до 6 акторів у кадрі"
+ "notes": "На широкому екрані студія тепер розташована в ширину: 6 кімнат у ряд і 3 поверхи"
 }
