@@ -1,8 +1,8 @@
 {
- "version": "0.16.0",
- "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.16.0/game-0.16.0.zip",
- "checksum": "24400552ec9d4b34fbd543a7bcb98ff98d421f0a83c2a86396c1d88267d71b86",
+ "version": "0.17.0",
+ "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.17.0/game-0.17.0.zip",
+ "checksum": "c62754dac9fa7f820c4368d951e5ddda2ed1190d5eef4dd11009d457da4703c1",
  "native": 12,
  "apk": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.12.1/kino-ne-dlya-mamy-0.12.1.apk",
- "notes": "Живі коридори: сходи, доріжки, світло, нові речі з жартами та студійний кіт Вентиль"
+ "notes": "Швидка зйомка, мрії акторів, альбом невдалих дублів, продовження хітів і студія-суперниця"
 }
