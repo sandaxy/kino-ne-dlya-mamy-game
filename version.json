@@ -1,8 +1,8 @@
 {
- "version": "0.19.0",
- "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.19.0/game-0.19.0.zip",
- "checksum": "a9c65f602a8dd29a4b854a1e283e1bc86407b43c435ec91c5d468b6d640adb29",
+ "version": "0.20.0",
+ "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.20.0/game-0.20.0.zip",
+ "checksum": "0b3adb4d072873f2a0bf6b4ca787e3968191b6c21709d9f564b3ef27116d9a5c",
  "native": 12,
  "apk": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.12.1/kino-ne-dlya-mamy-0.12.1.apk",
- "notes": "Зал слави: 12 досягнень і фільми, що взяли премію. Після перемоги — Велика премія раз на рік"
+ "notes": "Нові жанри «Жахи» і «Казка» та сезонні події міста: фестиваль, тиждень жахів, канікули, ярмарок реквізиту"
 }
