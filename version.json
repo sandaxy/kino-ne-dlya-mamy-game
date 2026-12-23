@@ -1,8 +1,8 @@
 {
- "version": "0.20.0",
- "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.20.0/game-0.20.0.zip",
- "checksum": "0b3adb4d072873f2a0bf6b4ca787e3968191b6c21709d9f564b3ef27116d9a5c",
- "native": 12,
- "apk": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.12.1/kino-ne-dlya-mamy-0.12.1.apk",
- "notes": "Нові жанри «Жахи» і «Казка» та сезонні події міста: фестиваль, тиждень жахів, канікули, ярмарок реквізиту"
+ "version": "0.21.0",
+ "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.21.0/game-0.21.0.zip",
+ "checksum": "96bced72794ff617b69f19bbb440dba51e89a8c4d69730bfef859d402c397ac8",
+ "native": 14,
+ "apk": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.21.0/kino-ne-dlya-mamy-0.21.0.apk",
+ "notes": "Довга кампанія: 8 глав, 4 нові рівні студії та нові суперники. Плівка, завдання дня, подарунки й тижнева ціль. Замість банкрутства приходить інвестор. Копії збереження та файл для перенесення. 28 нових фільмів, 31 лист, історії акторів, два великі павільйони. Збереження лишається."
 }
