@@ -1,8 +1,8 @@
 {
- "version": "0.21.0",
- "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.21.0/game-0.21.0.zip",
- "checksum": "96bced72794ff617b69f19bbb440dba51e89a8c4d69730bfef859d402c397ac8",
+ "version": "0.22.0",
+ "zip": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.22.0/game-0.22.0.zip",
+ "checksum": "993c6ca886d0208b0ef08789c17a0f521c14a38ad5e3693a2bb67a79a068ad48",
  "native": 14,
  "apk": "https://github.com/sandaxy/kino-ne-dlya-mamy-game/releases/download/v0.21.0/kino-ne-dlya-mamy-0.21.0.apk",
- "notes": "Довга кампанія: 8 глав, 4 нові рівні студії та нові суперники. Плівка, завдання дня, подарунки й тижнева ціль. Замість банкрутства приходить інвестор. Копії збереження та файл для перенесення. 28 нових фільмів, 31 лист, історії акторів, два великі павільйони. Збереження лишається."
+ "notes": "Сюжет і монтажна: у кожного фільму повороти й фінали, монтаж, музика та афіша, другий дубль, історія студії про Фільм №0, нові репліки й питання акторів"
 }
